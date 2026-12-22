@@ -1,0 +1,21 @@
+id,client,email,amount_uah,due_date,paid
+I01,Клієнт 01 (навчальний),test01@example.invalid,1125,2026-12-24,false
+I02,Клієнт 02 (навчальний),test02@example.invalid,1250,2026-12-24,false
+I03,Клієнт 03 (навчальний),test03@example.invalid,1375,2026-12-24,false
+I04,Клієнт 04 (навчальний),test04@example.invalid,1500,2026-12-24,false
+I05,Клієнт 05 (навчальний),test05@example.invalid,1625,2026-12-24,false
+I06,Клієнт 06 (навчальний),test06@example.invalid,1750,2026-12-24,false
+I07,Клієнт 07 (навчальний),test07@example.invalid,1875,2026-12-21,false
+I08,Клієнт 08 (навчальний),test08@example.invalid,2000,2026-12-21,false
+I09,Клієнт 09 (навчальний),test09@example.invalid,2125,2026-12-21,false
+I10,Клієнт 10 (навчальний),test10@example.invalid,2250,2026-12-21,false
+I11,Клієнт 11 (навчальний),test11@example.invalid,2375,2026-12-18,false
+I12,Клієнт 12 (навчальний),test12@example.invalid,2500,2026-12-18,false
+I13,Клієнт 13 (навчальний),test13@example.invalid,2625,2026-12-18,false
+I14,Клієнт 14 (навчальний),test14@example.invalid,2750,2026-12-18,false
+I15,Клієнт 15 (навчальний),test15@example.invalid,2875,2026-12-30,false
+I16,Клієнт 16 (навчальний),test16@example.invalid,3000,2026-12-30,false
+I17,Клієнт 17 (навчальний),test17@example.invalid,3125,2026-12-24,true
+I18,Клієнт 18 (навчальний),invalid,3250,2026-12-24,false
+I19,Клієнт 19 (навчальний),test19@example.invalid,3375,invalid,false
+I20,Клієнт 20 (навчальний),test20@example.invalid,-10,2026-12-24,false
